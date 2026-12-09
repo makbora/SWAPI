@@ -24,9 +24,9 @@ public class Films
             return "One or both films not found.";
         }
 
-        var overlappingCharacters = film1.Characters.Values
-            .Where(c => film2.Characters.Values.Any(c2 => c2.Name == c.Name))
-            .Select(c => c.Name)
+        var overlappingCharacters = film1.Characters.Keys
+            .Where(c => film2.Characters.ContainsKey(c))
+            .Select(c => film1.Characters[c].Name)
             .ToList();
         
         StringBuilder sb = new StringBuilder();
