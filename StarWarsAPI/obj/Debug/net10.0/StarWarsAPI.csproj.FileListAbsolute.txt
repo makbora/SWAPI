@@ -1,0 +1,14 @@
+E:\Development\SWAPI\StarWarsAPI\bin\Debug\net10.0\StarWarsAPI.exe
+E:\Development\SWAPI\StarWarsAPI\bin\Debug\net10.0\StarWarsAPI.deps.json
+E:\Development\SWAPI\StarWarsAPI\bin\Debug\net10.0\StarWarsAPI.runtimeconfig.json
+E:\Development\SWAPI\StarWarsAPI\bin\Debug\net10.0\StarWarsAPI.dll
+E:\Development\SWAPI\StarWarsAPI\bin\Debug\net10.0\StarWarsAPI.pdb
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.AssemblyInfoInputs.cache
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.AssemblyInfo.cs
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.csproj.CoreCompileInputs.cache
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.dll
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\refint\StarWarsAPI.dll
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.pdb
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.genruntimeconfig.cache
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\ref\StarWarsAPI.dll
