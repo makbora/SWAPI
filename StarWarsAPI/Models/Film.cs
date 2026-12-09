@@ -16,11 +16,11 @@ public class Film
     [JsonPropertyName("characters")]
     public List<string>? CharacterIds { get; set; }
 
-    public Dictionary<string, Character> Characters { get; set; }
+    public Dictionary<int, Character> Characters { get; set; }
 
     public Film()
     {
-        Characters = new Dictionary<string, Character>();
+        Characters = new Dictionary<int, Character>();
     }
 
     public String getFilmDetails(int maxCharacters = 4)

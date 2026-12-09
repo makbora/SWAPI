@@ -12,3 +12,4 @@ E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\refint\StarWarsAPI.dll
 E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.pdb
 E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.genruntimeconfig.cache
 E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\ref\StarWarsAPI.dll
+E:\Development\SWAPI\StarWarsAPI\obj\Debug\net10.0\StarWarsAPI.sourcelink.json

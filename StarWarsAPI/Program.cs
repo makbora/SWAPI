@@ -28,12 +28,12 @@ Console.WriteLine("Original Trilogy Overlapping Characters:");
 StringBuilder sb = new StringBuilder();
 List<Film> originalTrilogyFilms = films.Results.Where(f => f.EpisodeId == 4 || f.EpisodeId == 5 || f.EpisodeId == 6).ToList();
 
-originalTrilogyFilms[0].Characters.Values.ToList().ForEach(c1 =>
+originalTrilogyFilms[0].Characters.Keys.ToList().ForEach(c1 =>
 {
-    if (originalTrilogyFilms[1].Characters.Values.Any(c2 => c2.Name == c1.Name) &&
-        originalTrilogyFilms[2].Characters.Values.Any(c3 => c3.Name == c1.Name))
+    if (originalTrilogyFilms[1].Characters.ContainsKey(c1) &&
+        originalTrilogyFilms[2].Characters.ContainsKey(c1))
     {
-        sb.AppendLine($"- {c1.Name}");
+        sb.AppendLine($"- {originalTrilogyFilms[0].Characters[c1].Name}");
     }
 });
 

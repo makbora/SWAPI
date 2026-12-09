@@ -45,15 +45,14 @@ public class FilmClient
             return "Bad Request: No character IDs found for the film.";
         }
 
-        List<Character> characters = new List<Character>();
-
         foreach (var characterId in film.CharacterIds)
         {
             var response = await _client.GetStringAsync(characterId);
             var character = JsonSerializer.Deserialize<Character>(response);
+            int id=int.Parse(characterId.Split('/').Where(s => !string.IsNullOrEmpty(s)).Last());
             if (character != null)
             {
-                film.Characters.Add(characterId, character);
+                film.Characters.Add(id, character);
             }
         }
         return "Character details populated successfully.";
